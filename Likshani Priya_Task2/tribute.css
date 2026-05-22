@@ -1,0 +1,152 @@
+body {
+    background-position: fixed;
+    background-image: url("https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExc3cyMHE4aWY0bWp2ZGdxbzFubnFrbWtjanhraXVvbmlxNDkzNDVuZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Q34Q46x7bUUKJfbn0s/giphy.gif");
+    background-size: cover;
+    color: white;
+    font-family: "Poppins", sans-serif;
+}
+
+nav {
+    backdrop-filter: blur(20px);
+    width: 100%;
+    box-shadow: 0px 8px 15px rgba(0, 102, 255, 0.6);
+}
+
+.priya {
+    backdrop-filter: blur(30px);
+    border: 2px solid black;
+    border-radius: 45px;
+    height: 150px;
+}
+
+.win {
+    border: 2px solid black;
+    border-radius: 20px;
+}
+
+.likshani {
+    color: black;
+}
+
+.likshani h2 {
+    color:whitesmoke;
+    animation-name: shake;
+    animation-iteration-count: infinite;
+    animation-duration: 3s;
+    animation-timing-function: ease-in-out;
+    animation-direction: alternate;
+}
+
+@keyframes shake {
+    0% {
+        transform: translateY(-2px);
+    }
+
+    100% {
+        transform: translateY(6px);
+    }
+}
+
+ .likshani .card {
+    border-radius: 30px;
+    transition: 0.2s ease;
+    box-shadow: 0px 0px 25px pink;
+    background-color: black;
+    color: white;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+
+}
+
+.progress {
+    height: 60px;
+    font-size: 20px;
+}
+
+#joy{
+    width: 700px;
+    height: auto;
+}
+
+.overlay {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.6);
+    bottom: -100%;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    transition: 0.4s ease;
+    display: flex;
+    place-items: center;
+    padding: 10px;
+
+}
+
+.dora:hover .overlay {
+    bottom: 0%
+}
+
+.dora {
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0px 0px 25px pink;
+    
+}
+@keyframes Universe{
+    from{
+        transform: rotateY(0deg);
+    }
+    to{
+        transform: rotateY(360deg);
+    }
+}
+.dora img {
+    transition: 0.5s;
+    
+}
+
+.dora:hover img {
+    transform: scale(1.1);
+}
+
+#scroll-outer {
+    border-top: 2px solid cyan;
+    border-bottom: 2px solid cyan;
+    background-color: black;
+    padding-top: 10px;
+
+    overflow: hidden;
+
+    white-space: nowrap;
+}
+
+#scroll-inner {
+    display: inline-block;
+    font-size: 28px;
+    font-weight: bold;
+    color: cyan;
+    animation: salute 15s linear infinite;
+}
+@keyframes salute{
+    0%{
+        transform: translateX(100%);
+    }
+    100%{
+        transform: translateX(-100%);
+    }
+}
+.offcanvas-top{
+    background-image: linear-gradient(to top, #30cfd0 0%, #330867 100%);
+    height: fit-content;
+    padding-left: 400px;
+}
+.plenty{
+    animation: Universe linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+.btn-close{
+    filter: invert(1);
+}
