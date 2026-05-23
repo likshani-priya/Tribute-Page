@@ -16,4 +16,4 @@ FEATURES:
 --> Embedded YouTube Interviews.
 
 DEMO VIDEO:
-  A demo video of the project is available here: https://drive.google.com/file/d/1L3Poxophdw0CDkg2swouOyjNoK61tbvT/view?usp=drive_link
+  A demo video of the project is available here: https://drive.google.com/file/d/1L3Poxophdw0CDkg2swouOyjNoK61tbvT/view?usp=sharing
